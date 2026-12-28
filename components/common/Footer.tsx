@@ -57,7 +57,7 @@ export function Footer() {
 
   const socialLinks = [
     { icon: Github, href: "https://github.com/nahomjim91", label: "GitHub" },
-    { icon: Linkedin, href: "https://www.linkedin.com/in/selihom-kidane-b50034276", label: "LinkedIn" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/selihom-gile-b50034276", label: "LinkedIn" },
     { icon: Instagram, href: "https://www.instagram.com/selihom.k/", label: "Instagram" },
   ];
 
@@ -216,7 +216,7 @@ export function Footer() {
           <div className="py-8">
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
               <p className="text-sm font-light text-muted tracking-wide">
-                © {new Date().getFullYear()} Selihom Kidane. All rights reserved.
+                © {new Date().getFullYear()} Selihom Gile. All rights reserved.
               </p>
             </div>
           </div>
