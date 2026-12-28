@@ -350,7 +350,7 @@ export function About() {
                   <div className="flex items-center justify-center h-full">
                     <Image
                       src="/images/profile.png"
-                      alt="About Selihom Kidane"
+                      alt="About Selihom Gile"
                       fill
                       className="object-cover md:grayscale hover:grayscale-0 transition-all duration-700"
                     />

@@ -210,7 +210,7 @@ export function Hero() {
   }, [mouseX, mouseY]);
 
   const firstName = "Selihom".split("");
-  const lastName = "Kidane".split("");
+  const lastName = "Gile".split("");
 
   return (
     <section
