@@ -160,11 +160,11 @@ export const projects: Project[] = [
 
   {
     id: "primaeri",
-    title: "Primaeri",
+    title: "Prima Production",
     description:
-      "Professional photography portfolio engineered for high-resolution media display and structured service visibility.",
+      "Cinematic redesign for a wedding photo and film crew. The homepage plays like a film, and couples build their own wedding package and send it on WhatsApp.",
     image: "/images/projects/primaeri.png",
-    tech: ["Next.js", "Framer Motion", "SEO"],
+    tech: ["Next.js", "TailwindCSS", "Node.js", "PostgreSQL"],
     category: "Creative Portfolio",
     priority: 9,
     links: {
